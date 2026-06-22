@@ -1,0 +1,527 @@
+* {
+    padding: 0%;
+    margin: 0%;
+}
+
+a {
+    text-decoration: none;
+}
+
+.clear {
+    clear: both;
+}
+
+.header {}
+
+.container {
+    width: 75%;
+    margin: auto;
+}
+
+.header-contant {
+    width: 60%;
+    float: left;
+    margin-block: 80px;
+
+}
+
+
+.header-contant h2 {
+    font-family:
+        ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 60px;
+    font-weight: 700;
+}
+
+.header-contant p {
+    font-family:
+        ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 20px;
+    font-weight: 400;
+    color: #4a5565;
+    Line height: 33px;
+    padding-top: 30px;
+}
+
+.header-contant .header-btn {
+    margin-top: 70px;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", ;
+
+}
+
+.header-contant .button-start {
+    color: white;
+    background-color: black;
+    font-size: 18px;
+    font-weight: 500;
+    padding-inline: 40px;
+    padding-block: 20px;
+    border-radius: 9px;
+
+}
+
+.header-contant .button-learn {
+    padding-inline: 20px;
+    padding-block: 20px;
+    border: 1px solid #364153;
+    margin-left: 22px;
+    border-radius: 12px;
+    font-family: system-ui - 500;
+
+
+
+}
+
+.header-image {
+    width: 35%;
+    float: left;
+    margin-block: 80px;
+
+
+}
+
+.header-image img {
+    width: 100%;
+    border-radius: 22px;
+
+}
+
+
+
+.contant-two {
+    text-align: center;
+}
+
+.container .contant-two h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+    ;
+    font-weight: 700;
+    font-size: 36px;
+    margin-block: 11px;
+}
+
+.container .contant-two p {
+    font-weight: 400;
+    color: #4a5565;
+    font-size: 20px;
+
+
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji"
+
+
+
+}
+
+.section-two {}
+
+.card {}
+
+.all-card {
+
+
+
+    text-align: center;
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+
+}
+
+.all-card .card p {
+    font-weight: 400;
+    font-size: 14px;
+    color: #364153;
+    line-height: 23px;
+}
+
+.all-card .card h4 {
+    font-weight: 700;
+    font-size: 20px;
+    line-height: 28px;
+    color: #101828;
+
+
+
+
+
+
+}
+
+.card1 {
+    width: 29.5555%;
+    margin-inline: 20px;
+
+    height: 220px;
+    margin-top: 60px;
+    background-color: #DBEAFE;
+    float: left;
+    border-radius: 10%;
+}
+
+.card2 {
+    width: 29.5555%;
+    margin-inline: 20px;
+
+    height: 220px;
+    margin-top: 60px;
+    background-color: #D0FAE5;
+    float: left;
+    border-radius: 10%;
+}
+
+.card3 {
+    width: 29.5555%;
+    margin-inline: 20px;
+    height: 220px;
+    margin-top: 60px;
+    background-color: #F3E8FF;
+    float: left;
+    border-radius: 10%;
+}
+
+
+.div-shaap-1 {
+    padding: 1px;
+    width: 60PX;
+    height: 60px;
+    background-color: blueviolet;
+    margin: auto;
+    margin-block: 30px;
+    border-radius: 8%;
+}
+
+.shaap-1 {
+    width: 30PX;
+    height: 30px;
+    background-color: khaki;
+    margin: auto;
+    margin-block: 15px;
+    border-radius: 5%;
+}
+
+.div-shaap-2 {
+    width: 60PX;
+    height: 60px;
+    background-color: saddlebrown;
+    margin: auto;
+    padding: 1px;
+    margin-block: 30px;
+    border-radius: 8%;
+}
+
+
+
+.shaap-2 {
+    width: 30PX;
+    height: 30px;
+    background-color: seagreen;
+    margin: auto;
+    margin-block: 15px;
+    border-radius: 50%;
+}
+
+
+
+.div-shaap-3 {
+    width: 60PX;
+    height: 60px;
+    background-color: aqua;
+    margin: auto;
+    padding: 1px;
+    margin-block: 30px;
+    border-radius: 8%;
+}
+
+
+
+.shaap-3 {
+    width: 30PX;
+    height: 30px;
+    background-color: darkblue;
+    margin: auto;
+    margin-block: 15px;
+    border-radius: 5%;
+}
+
+
+.section-three {
+    margin-top: 70px;
+}
+
+.three-image {
+    width: 45%;
+    float: left;
+    margin-right: 40px;
+
+}
+
+.three-image img {
+    width: 99%;
+}
+
+.three-contant {
+    float: left;
+    padding-left: 25px;
+
+}
+
+.three-contant h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-size: 30px;
+    font-weight: 700;
+    line-height: 36px;
+    color: #101828;
+
+
+}
+
+.three-contant-card {
+    margin-block: 30px;
+    font-family: background-color: #101828;
+
+}
+
+.three-contant-card p {
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 24px;
+    color: #4a5565;
+
+
+}
+
+.three-contant-card1 {
+    margin-block: 20px;
+    padding-left: 25px;
+    border-left: 4px solid red;
+
+
+}
+
+.three-contant-card2 {
+    margin-block: 40px;
+    padding-left: 25px;
+    border-left: 4px solid red;
+}
+
+.three-contant-card3 {
+    margin-block: 20px;
+    padding-left: 25px;
+    border-left: 4px solid red;
+}
+
+.section-four {
+    background-color: #F9FAFB;
+    text-align: center;
+    margin-block: 60px;
+    padding-block: 70px;
+    height: 500px;
+}
+
+.section-four h3 {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    font-weight: 700;
+    font-size: 36px;
+    line-height: 40px;
+    color: #101828;
+}
+
+.section-four p {
+    font-family: ui-sans-serif, system-ui, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
+    color: #4a5565;
+    font-weight: 400;
+    font-size: 20px;
+    line-height: 28px;
+    margin-top: 20px;
+    margin-bottom: 60px;
+}
+
+.four-card1 {
+    background-color: #EFF6FF;
+    width: 31%;
+    float: left;
+
+}
+
+.four-card1 text {
+    float: left;
+    font-size: small;
+    border: 2px solid red;
+    padding-top: 30px;
+}
+
+.four-card1 img {
+    width: 15%;
+    border-radius: 50%;
+    float: left;
+    padding: 40px 30px 20px;
+
+
+}
+
+.four-card2 {
+    background-color: #EFF6FF;
+    width: 31%;
+    float: left;
+    margin-inline: 20px;
+
+}
+
+.four-card2 text {
+    float: left;
+    font-size: small;
+    border: 2px solid red;
+    padding-top: 30px;
+}
+
+.four-card2 img {
+    width: 15%;
+    border-radius: 50%;
+    float: left;
+    padding: 40px 30px 20px;
+
+
+}
+
+.four-card3 {
+    background-color: #EFF6FF;
+    width: 31%;
+    float: left;
+
+
+}
+
+.four-card3-text {
+    float: left;
+    font-size: small;
+    border: 2px solid red;
+    padding-top: 30px;
+}
+
+.four-card3 img {
+    width: 15%;
+    border-radius: 50%;
+    float: left;
+    padding: 40px 30px 20px;
+
+
+}
+
+.card-four p {
+    font-size: 16px;
+    line-height: 26px;
+    width: 400;
+    color: #364153;
+}
+
+
+
+
+
+/* ===========================
+        SECTION FIVE
+=========================== */
+
+.section-five {
+    padding: 80px 0;
+}
+
+
+.form-title {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.form-title h3 {
+    font-size: 35px;
+    margin-bottom: 15px;
+}
+
+.form-title p {
+    color: gray;
+    line-height: 1.6;
+}
+
+
+/* FORM */
+
+.join-form {
+    width: 70%;
+    margin: auto;
+}
+
+
+/* FIRST ROW */
+
+.form-row {
+    margin-bottom: 20px;
+}
+
+
+.form-row .input-group {
+    width: 48%;
+    float: left;
+}
+
+.form-row .input-group:last-child {
+    float: right;
+}
+
+
+/* INPUT GROUP */
+
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: 600;
+}
+
+
+.input-group input,
+.input-group select,
+.input-group textarea {
+
+    width: 100%;
+
+    padding: 12px;
+
+    border: 1px solid #ddd;
+
+    border-radius: 6px;
+
+    font-size: 14px;
+}
+
+
+.input-group textarea {
+    height: 120px;
+    resize: none;
+}
+
+
+/* BUTTON */
+
+.submit-btn {
+
+    width: 100%;
+
+    padding: 15px;
+
+    background: black;
+
+    color: white;
+
+    border: none;
+
+    border-radius: 8px;
+
+    font-size: 16px;
+
+    cursor: pointer;
+}
+
+.submit-btn:hover {
+    background: #222;
+}
